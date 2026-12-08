@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="30" viewBox="0 0 108 30" role="img">
+  <title>Windows</title>
+  <rect x=".5" y=".5" width="107" height="29" rx="6" fill="#10182A" stroke="#00F0FF"/>
+  <g transform="translate(9 7) scale(.67)"><path d="M2 3l9-1v9H2zm11-1l9-1v10h-9zM2 13h9v9l-9-1zm11 0h9v10l-9-1z" fill="#00F0FF"/></g>
+  <text x="33" y="15" dominant-baseline="central" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#F3FAFF">Windows</text>
+</svg>
