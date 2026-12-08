@@ -6,7 +6,7 @@
 
 `Python` · `SQL` · `C/C++` · `Inteligência Artificial`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcos%20Lima-2367F4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcoslima-tech/)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/marcoslima-tech/)
 
 </div>
 
@@ -20,16 +20,16 @@ Meu foco atual é desenvolver habilidades em programação, especialmente Python
 
 ## Tecnologias em aprendizado
 
-![Python](https://img.shields.io/badge/Python-10182A?style=for-the-badge&logo=python&logoColor=00F0FF)
-![SQL](https://img.shields.io/badge/SQL-10182A?style=for-the-badge&logo=postgresql&logoColor=00F0FF)
-![C](https://img.shields.io/badge/C-10182A?style=for-the-badge&logo=c&logoColor=00F0FF)
-![C++](https://img.shields.io/badge/C%2B%2B-10182A?style=for-the-badge&logo=cplusplus&logoColor=00F0FF)
+![Python](assets/badges/python.svg)
+![SQL](assets/badges/sql.svg)
+![C](assets/badges/c.svg)
+![C++](assets/badges/cpp.svg)
 
 ## Ferramentas e conhecimentos complementares
 
-![GitHub](https://img.shields.io/badge/GitHub-10182A?style=for-the-badge&logo=github&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-10182A?style=for-the-badge&logoColor=00F0FF)
-![Codex](https://img.shields.io/badge/Codex-10182A?style=for-the-badge&logoColor=00F0FF)
+![GitHub](assets/badges/github.svg)
+![Windows](assets/badges/windows.svg)
+![Codex](assets/badges/codex.svg)
 
 - Sistemas ERP e e-commerce
 - Manutenção de computadores
